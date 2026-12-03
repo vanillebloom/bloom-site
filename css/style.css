@@ -21,7 +21,7 @@
 *, *::before, *::after { box-sizing: border-box; }
 html { scroll-behavior: smooth; }
 body {
-  cursor: url("../images/logos/curseur.png") 16 16, auto;
+  cursor: auto;
   margin: 0;
   font-family: "Outfit", system-ui, -apple-system, "Segoe UI", sans-serif;
   color: var(--noir);
@@ -30,7 +30,7 @@ body {
   -webkit-font-smoothing: antialiased;
 }
 img { max-width: 100%; display: block; }
-a, button, .carte-campagne { cursor: url("../images/logos/curseur.png") 16 16, pointer; }
+a, button, .carte-campagne { cursor: pointer; }
 a { color: var(--noir); }
 a:hover { color: var(--gris); }
 h1, h2, h3, p { margin: 0; }
@@ -47,7 +47,7 @@ h1, h2, h3, p { margin: 0; }
   padding: 16px 32px;
   border-radius: var(--pill);
   border: 0;
-  cursor: url("../images/logos/curseur.png") 16 16, pointer;
+  cursor: pointer;
   transition: transform .25s cubic-bezier(.34, 1.8, .64, 1);
 }
 .btn:hover { transform: scale(1.06); }
@@ -86,7 +86,7 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--orange-vif); ou
   .nav-burger {
     display: flex; align-items: center; justify-content: center;
     width: 48px; height: 48px; border: 0; border-radius: var(--pill);
-    background: var(--noir); color: var(--blanc); cursor: url("../images/logos/curseur.png") 16 16, pointer;
+    background: var(--noir); color: var(--blanc); cursor: pointer;
   }
   .nav-liens { display: none; width: 100%; flex-direction: column; align-items: stretch; gap: 4px; padding: 8px 0 6px; }
   .nav.ouvert .nav-liens { display: flex; }
@@ -262,7 +262,7 @@ h2 { font-size: 40px; font-weight: 700; line-height: 1.1; }
   background: var(--noir);
   color: var(--blanc);
   display: flex; align-items: center; justify-content: center;
-  cursor: url("../images/logos/curseur.png") 16 16, pointer;
+  cursor: pointer;
   transition: transform .25s cubic-bezier(.34, 1.8, .64, 1), opacity .2s;
 }
 .fleche:hover { transform: translateY(-50%) scale(1.08); }
@@ -343,7 +343,7 @@ a.carte-campagne:hover { transform: translateY(-4px); color: var(--noir); }
 .onglets { display: inline-flex; flex-wrap: wrap; justify-content: center; gap: 6px; background: var(--blanc); border-radius: var(--pill); padding: 6px; }
 .onglet {
   font-family: inherit; font-size: 16px; font-weight: 600;
-  border: 0; cursor: url("../images/logos/curseur.png") 16 16, pointer;
+  border: 0; cursor: pointer;
   padding: 12px 26px; border-radius: var(--pill);
   background: var(--blanc); color: var(--noir);
 }
@@ -452,7 +452,7 @@ a.carte-campagne:hover { transform: translateY(-4px); color: var(--noir); }
 .filtres { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; }
 .filtre {
   font-family: inherit; font-size: 15px; font-weight: 600;
-  cursor: url("../images/logos/curseur.png") 16 16, pointer;
+  cursor: pointer;
   padding: 10px 20px; border-radius: var(--pill);
   border: 2px solid var(--noir);
   background: var(--blanc); color: var(--noir);
@@ -494,7 +494,7 @@ a.carte-campagne:hover { transform: translateY(-4px); color: var(--noir); }
   font-family: inherit; font-size: 15px; font-weight: 600;
   padding: 6px 16px 6px 6px; border-radius: var(--pill);
   border: 2px solid var(--bleu); background: var(--blanc); color: var(--noir);
-  cursor: url("../images/logos/curseur.png") 16 16, pointer;
+  cursor: pointer;
 }
 .puce[data-sel=""] { padding-left: 16px; }
 .puce[aria-pressed="true"] { background: var(--noir); border-color: var(--noir); color: var(--blanc); }
@@ -503,7 +503,7 @@ a.carte-campagne:hover { transform: translateY(-4px); color: var(--noir); }
 .tout-voir {
   margin-left: auto; font-family: inherit; font-size: 16px; font-weight: 600;
   background: none; border: 0; padding: 6px 0; text-decoration: underline; text-underline-offset: 4px;
-  cursor: url("../images/logos/curseur.png") 16 16, pointer;
+  cursor: pointer;
 }
 @media (max-width: 760px) {
   .selecteur { flex-wrap: nowrap; justify-content: flex-start; overflow-x: auto; scrollbar-width: none; margin: 0 -16px; padding: 2px 16px; }
@@ -532,7 +532,7 @@ a.carte-campagne:hover { transform: translateY(-4px); color: var(--noir); }
 .carte-roster {
   font-family: inherit; color: var(--noir); text-align: center;
   border: 2px solid var(--bleu); background: var(--blanc);
-  cursor: url("../images/logos/curseur.png") 16 16, pointer;
+  cursor: pointer;
   transition: transform .25s cubic-bezier(.34, 1.8, .64, 1);
 }
 .carte-roster:hover { transform: translateY(-4px); }
@@ -554,7 +554,7 @@ a.carte-campagne:hover { transform: translateY(-4px); color: var(--noir); }
   width: 44px; height: 44px; border-radius: var(--pill); border: 0;
   background: var(--bleu); color: var(--noir);
   display: flex; align-items: center; justify-content: center;
-  cursor: url("../images/logos/curseur.png") 16 16, pointer;
+  cursor: pointer;
 }
 .fiche-dialog .fiche-haut { padding-right: 40px; }
 .fiche-dialog .fiche-id h2 { font-size: 30px; }
