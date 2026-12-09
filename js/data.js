@@ -59,12 +59,12 @@ window.BLOOM = {
       nom: "Rojin & Fuziah",
       categories: ["Valorant", "React", "Multigaming"],
       plateformes: [
-        { nom: "YouTube", compte: "Rojin & Fuziah - Valorant", abonnes: 130000, lien: "https://www.youtube.com/@RojinFuziahVLR" },
-        { nom: "TikTok", compte: "@rojin_x_fuziahvlr", abonnes: 84100, lien: "https://www.tiktok.com/@rojin_x_fuziahvlr" },
-        { nom: "Twitch", compte: "RojinEtFuziah", abonnes: 32486, lien: "https://www.twitch.tv/rojinetfuziah" },
-        { nom: "YouTube", compte: "Rojin & Fuziah - Gaming", abonnes: 28000, lien: "https://www.youtube.com/@RojinetFuziah" },
-        { nom: "YouTube", compte: "Rojin & Fuziah - React", abonnes: 20800, lien: "https://www.youtube.com/@RojinFuziahReact" },
-        { nom: "Instagram", compte: "@rojinfuziah", abonnes: 9564, lien: "https://www.instagram.com/rojinfuziah/" }
+        { nom: "YouTube", compte: "Rojin & Fuziah - Valorant", abonnes: 131000, lien: "https://www.youtube.com/@RojinFuziahVLR" },
+        { nom: "TikTok", compte: "@rojin_x_fuziahvlr", abonnes: 84000, lien: "https://www.tiktok.com/@rojin_x_fuziahvlr" },
+        { nom: "Twitch", compte: "RojinEtFuziah", abonnes: 32577, lien: "https://www.twitch.tv/rojinetfuziah" },
+        { nom: "YouTube", compte: "Rojin & Fuziah - Gaming", abonnes: 28500, lien: "https://www.youtube.com/@RojinetFuziah" },
+        { nom: "YouTube", compte: "Rojin & Fuziah - React", abonnes: 21300, lien: "https://www.youtube.com/@RojinFuziahReact" },
+        { nom: "Instagram", compte: "@rojinfuziah", abonnes: 9616, lien: "https://www.instagram.com/rojinfuziah/" }
       ],
       photo: "images/talents/rojin-fuziah.jpg"
     },
@@ -72,12 +72,12 @@ window.BLOOM = {
       nom: "Clinko",
       categories: ["IRL", "Multigaming", "React"],
       plateformes: [
-        { nom: "YouTube", compte: "Clinko", abonnes: 435000, lien: "https://www.youtube.com/@Clinkoo" },
-        { nom: "TikTok", compte: "@clinko_", abonnes: 196000, lien: "https://www.tiktok.com/@clinko_" },
-        { nom: "YouTube", compte: "Clinko TV", abonnes: 181000, lien: "https://www.youtube.com/@ClinkoTV" },
-        { nom: "Twitch", compte: "Clinko", abonnes: 55594, lien: "https://www.twitch.tv/clinko" },
-        { nom: "YouTube", compte: "Clinko React", abonnes: 22600, lien: "https://www.youtube.com/@ClinkoReact" },
-        { nom: "Instagram", compte: "@clinkoo", abonnes: 20700, lien: "https://www.instagram.com/clinkoo/" }
+        { nom: "YouTube", compte: "Clinko", abonnes: 437000, lien: "https://www.youtube.com/@Clinkoo" },
+        { nom: "TikTok", compte: "@clinko_", abonnes: 196100, lien: "https://www.tiktok.com/@clinko_" },
+        { nom: "YouTube", compte: "Clinko TV", abonnes: 184000, lien: "https://www.youtube.com/@ClinkoTV" },
+        { nom: "Twitch", compte: "Clinko", abonnes: 55813, lien: "https://www.twitch.tv/clinko" },
+        { nom: "YouTube", compte: "Clinko React", abonnes: 25000, lien: "https://www.youtube.com/@ClinkoReact" },
+        { nom: "Instagram", compte: "@clinkoo", abonnes: 20791, lien: "https://www.instagram.com/clinkoo/" }
       ],
       photo: "images/talents/clinko.jpg"
     },
@@ -85,10 +85,10 @@ window.BLOOM = {
       nom: "Darick",
       categories: ["Valorant", "Multigaming"],
       plateformes: [
-        { nom: "YouTube", compte: "DARICK", abonnes: 52900, lien: "https://www.youtube.com/@darick9" },
+        { nom: "YouTube", compte: "DARICK", abonnes: 53200, lien: "https://www.youtube.com/@darick9" },
         { nom: "TikTok", compte: "@cdarick", abonnes: 49000, lien: "https://www.tiktok.com/@cdarick" },
-        { nom: "Twitch", compte: "Darick", abonnes: 24452, lien: "https://www.twitch.tv/darick" },
-        { nom: "YouTube", compte: "DARICK Gaming", abonnes: 31500, lien: "https://www.youtube.com/@darick_gaming" },
+        { nom: "Twitch", compte: "Darick", abonnes: 24431, lien: "https://www.twitch.tv/darick" },
+        { nom: "YouTube", compte: "DARICK Gaming", abonnes: 34300, lien: "https://www.youtube.com/@darick_gaming" },
         { nom: "Instagram", compte: "@moidarick", abonnes: 4293, lien: "https://www.instagram.com/moidarick/" }
       ],
       photo: "images/talents/darick.jpg"
@@ -97,10 +97,10 @@ window.BLOOM = {
       nom: "Falka",
       categories: ["Valorant"],
       plateformes: [
-        { nom: "TikTok", compte: "@falkalive", abonnes: 344100, lien: "https://www.tiktok.com/@falkalive" },
-        { nom: "Twitch", compte: "FalkaLive", abonnes: 140763, lien: "https://www.twitch.tv/falkalive" },
+        { nom: "TikTok", compte: "@falkalive", abonnes: 345400, lien: "https://www.tiktok.com/@falkalive" },
+        { nom: "Twitch", compte: "FalkaLive", abonnes: 140850, lien: "https://www.twitch.tv/falkalive" },
         { nom: "YouTube", compte: "Falka", abonnes: 119000, lien: "https://www.youtube.com/@FalkaLive" },
-        { nom: "Instagram", compte: "@falkalive7", abonnes: 36534, lien: "https://www.instagram.com/falkalive7/" }
+        { nom: "Instagram", compte: "@falkalive7", abonnes: 36704, lien: "https://www.instagram.com/falkalive7/" }
       ],
       photo: "images/talents/falka.jpg"
     },
@@ -108,10 +108,10 @@ window.BLOOM = {
       nom: "Nasse",
       categories: ["Valorant"],
       plateformes: [
-        { nom: "TikTok", compte: "@nasse.721", abonnes: 60600, lien: "https://www.tiktok.com/@nasse.721" },
-        { nom: "Twitch", compte: "Nasse721", abonnes: 34006, lien: "https://www.twitch.tv/nasse721" },
-        { nom: "YouTube", compte: "Nasse", abonnes: 30300, lien: "https://www.youtube.com/@Nasse721" },
-        { nom: "Instagram", compte: "@nasse_721", abonnes: 12969, lien: "https://www.instagram.com/nasse_721/" }
+        { nom: "TikTok", compte: "@nasse.721", abonnes: 60900, lien: "https://www.tiktok.com/@nasse.721" },
+        { nom: "Twitch", compte: "Nasse721", abonnes: 34362, lien: "https://www.twitch.tv/nasse721" },
+        { nom: "YouTube", compte: "Nasse", abonnes: 30700, lien: "https://www.youtube.com/@Nasse721" },
+        { nom: "Instagram", compte: "@nasse_721", abonnes: 13116, lien: "https://www.instagram.com/nasse_721/" }
       ],
       photo: "images/talents/nasse.jpg"
     },
@@ -119,10 +119,10 @@ window.BLOOM = {
       nom: "M2zoo",
       categories: ["Valorant"],
       plateformes: [
-        { nom: "TikTok", compte: "@m2zoo_", abonnes: 54200, lien: "https://www.tiktok.com/@m2zoo_" },
-        { nom: "Twitch", compte: "M2zoo", abonnes: 19261, lien: "https://www.twitch.tv/m2zoo" },
-        { nom: "YouTube", compte: "M2zoo", abonnes: 8010, lien: "https://www.youtube.com/@m2zoo" },
-        { nom: "Instagram", compte: "@m2zoo_", abonnes: 8224, lien: "https://www.instagram.com/m2zoo_/" }
+        { nom: "TikTok", compte: "@m2zoo_", abonnes: 54400, lien: "https://www.tiktok.com/@m2zoo_" },
+        { nom: "Twitch", compte: "M2zoo", abonnes: 19482, lien: "https://www.twitch.tv/m2zoo" },
+        { nom: "YouTube", compte: "M2zoo", abonnes: 8220, lien: "https://www.youtube.com/@m2zoo" },
+        { nom: "Instagram", compte: "@m2zoo_", abonnes: 8280, lien: "https://www.instagram.com/m2zoo_/" }
       ],
       photo: "images/talents/m2zoo.jpg"
     },
@@ -130,9 +130,9 @@ window.BLOOM = {
       nom: "Ilazt",
       categories: ["Valorant"],
       plateformes: [
-        { nom: "YouTube", compte: "ILAZT", abonnes: 22500, lien: "https://www.youtube.com/@ILAZTT" },
-        { nom: "Twitch", compte: "ilazt", abonnes: 3038, lien: "https://www.twitch.tv/ilazt" },
-        { nom: "TikTok", compte: "@ilaztt", abonnes: 2824, lien: "https://www.tiktok.com/@ilaztt" }
+        { nom: "YouTube", compte: "ILAZT", abonnes: 22700, lien: "https://www.youtube.com/@ILAZTT" },
+        { nom: "Twitch", compte: "ilazt", abonnes: 3051, lien: "https://www.twitch.tv/ilazt" },
+        { nom: "TikTok", compte: "@ilaztt", abonnes: 2818, lien: "https://www.tiktok.com/@ilaztt" }
       ],
       photo: "images/talents/ilazt.jpg"
     },
@@ -140,10 +140,10 @@ window.BLOOM = {
       nom: "Brams",
       categories: ["Valorant"],
       plateformes: [
-        { nom: "TikTok", compte: "@bramsbewz", abonnes: 39600, lien: "https://www.tiktok.com/@bramsbewz" },
-        { nom: "Twitch", compte: "BramsBewz", abonnes: 33552, lien: "https://www.twitch.tv/bramsbewz" },
-        { nom: "YouTube", compte: "BramsBewz", abonnes: 12600, lien: "https://www.youtube.com/@BramsBewz" },
-        { nom: "Instagram", compte: "@bramsbewz", abonnes: 1602, lien: "https://www.instagram.com/bramsbewz/" }
+        { nom: "TikTok", compte: "@bramsbewz", abonnes: 39700, lien: "https://www.tiktok.com/@bramsbewz" },
+        { nom: "Twitch", compte: "BramsBewz", abonnes: 33651, lien: "https://www.twitch.tv/bramsbewz" },
+        { nom: "YouTube", compte: "BramsBewz", abonnes: 13100, lien: "https://www.youtube.com/@BramsBewz" },
+        { nom: "Instagram", compte: "@bramsbewz", abonnes: 1604, lien: "https://www.instagram.com/bramsbewz/" }
       ],
       photo: "images/talents/brams.jpg"
     }
