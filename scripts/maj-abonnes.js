@@ -104,8 +104,12 @@ async function twitch(lien, f) {
     body: JSON.stringify({ query: 'query{user(login:"' + m[1].toLowerCase() + '"){followers{totalCount}}}' }),
   }), 'Twitch');
   const n = d && d.data && d.data.user && d.data.user.followers && d.data.user.followers.totalCount;
-  if (typeof n !== 'number') throw new Error('chaîne Twitch introuvable');
-  return n;
+  if (typeof n === 'number') return n;
+  // Plan B : service public decapi.me (même chiffre, simple texte)
+  const r = await f('https://decapi.me/twitch/followcount/' + m[1].toLowerCase());
+  const t = r.ok ? (await r.text()).trim() : '';
+  if (/^\d+$/.test(t)) return Number(t);
+  throw new Error('chaîne Twitch introuvable');
 }
 
 const SOURCES = { YouTube: youtubeAuto, TikTok: tiktok, Instagram: instagram, Twitch: twitch };
@@ -125,10 +129,12 @@ async function mettreAJour({ f = fetch, cles = { youtube: (process.env.YOUTUBE_K
     const qui = createur + ' (' + plateforme + ')';
     let nouveau;
     try {
-      try { nouveau = await SOURCES[plateforme](lien, f, cles); }
-      catch (e1) { await new Promise(r => setTimeout(r, 5000)); nouveau = await SOURCES[plateforme](lien, f, cles); } // 2e essai si petite panne
+      for (let essai = 1; ; essai++) { // jusqu'à 3 essais si petite panne
+        try { nouveau = await SOURCES[plateforme](lien, f, cles); break; }
+        catch (e1) { if (essai >= 3) throw e1; await new Promise(r => setTimeout(r, 20000)); }
+      }
     } catch (e) {
-      rapport.alertes.push(qui + ' : ' + e.message + ', chiffre gardé (' + ancien + ')');
+      rapport.manques = (rapport.manques || []).concat(qui + ' : ' + e.message + ', chiffre gardé (' + ancien + ')');
       continue;
     }
     if (!Number.isFinite(nouveau) || nouveau <= 0) { rapport.alertes.push(qui + ' : chiffre invalide, gardé'); continue; }
@@ -150,6 +156,10 @@ if (require.main === module) {
   console.log('Clé YouTube : ' + k.length + ' caractères, ' + (k.startsWith('AIza') ? 'commence bien par AIza' : 'ne commence PAS par AIza') + ', finit par …' + k.slice(-4));
   mettreAJour().then(r => {
     console.log('Mis à jour :\n  ' + (r.maj.join('\n  ') || 'aucun'));
+    if (r.manques && r.manques.length) {
+      console.log('\nPas trouvés ce mois-ci (ancien chiffre gardé) :\n  ' + r.manques.join('\n  '));
+      if (r.manques.length >= 5) r.alertes.push(r.manques.length + ' chiffres introuvables : une clé ne marche peut-être plus');
+    }
     if (r.alertes.length) {
       console.log('\nÀ vérifier :\n  ' + r.alertes.join('\n  '));
       fs.writeFileSync(path.join(__dirname, '..', 'alertes.txt'), r.alertes.join('\n'));
