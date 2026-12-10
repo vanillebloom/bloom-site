@@ -78,6 +78,10 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--orange-vif); ou
 .nav-liens a[aria-current="page"] { text-decoration: underline; text-underline-offset: 6px; text-decoration-thickness: 2px; }
 .nav-liens .btn { font-size: 16px; padding: 12px 24px; }
 .nav-burger { display: none; }
+/* Bouton de langue FR | EN */
+.langue { display: inline-flex; gap: 2px; padding: 4px; background: var(--bleu); border-radius: var(--pill); font-size: 14px; }
+.nav-liens .langue a { padding: 7px 12px; border-radius: var(--pill); line-height: 1; }
+.nav-liens .langue a[aria-current] { background: var(--noir); color: var(--blanc); }
 
 @media (max-width: 760px) {
   .nav { flex-wrap: wrap; border-radius: var(--radius-lg); padding: 10px 10px 10px 22px; }
@@ -92,6 +96,7 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--orange-vif); ou
   .nav.ouvert .nav-liens { display: flex; }
   .nav-liens a { padding: 12px 8px; }
   .nav-liens .btn { text-align: center; margin-top: 6px; }
+  .nav-liens .langue { align-self: center; margin-top: 6px; }
 }
 
 /* ===== Vagues ===== */

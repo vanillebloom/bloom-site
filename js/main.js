@@ -4,6 +4,25 @@
   var data = window.BLOOM || { marques: [], talents: [], campagnes: [] };
   var MAIL = "vanille@bloomtalent.fr";
 
+  /* ---------- Langue : les pages anglaises sont dans /en/ (<html lang="en">) ---------- */
+  var EN = document.documentElement.lang === "en";
+  var RACINE = EN ? "../" : ""; // les images de data.js sont rangées à la racine du site
+  function tr(fr, en) { return EN ? en : fr; }
+  function u(src) { return !src || /^(https?:|\/)/.test(src) ? src : RACINE + src; }
+  var MOIS_EN = { janvier: "January", fevrier: "February", mars: "March", avril: "April", mai: "May", juin: "June", juillet: "July", aout: "August", septembre: "September", octobre: "October", novembre: "November", decembre: "December" };
+  var FORMATS_EN = { "Intégration": "Integration", "Vidéo courte": "Short video", "Vidéo dédiée": "Dedicated video" };
+  function trFormat(f) { return EN && FORMATS_EN[f] ? FORMATS_EN[f] : f; }
+  function trDate(d) {
+    if (!EN) return d;
+    return String(d || "").replace(/[A-Za-zÀ-ÿ]+/, function (m) {
+      return MOIS_EN[m.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "")] || m;
+    });
+  }
+  // Bouton FR | EN : on garde la fiche ou le filtre ouvert (#...) en changeant de langue
+  document.querySelectorAll(".langue a").forEach(function (a) {
+    a.addEventListener("click", function () { if (location.hash) a.href = a.getAttribute("href").split("#")[0] + location.hash; });
+  });
+
   // Chaque nouvelle page s'ouvre tout en haut (sauf lien vers une ancre précise)
   if ("scrollRestoration" in history) history.scrollRestoration = "manual";
   function enHaut() { if (!location.hash) window.scrollTo({ top: 0, left: 0, behavior: "instant" }); }
@@ -21,8 +40,8 @@
   function nombre(n) {
     if (n == null || n === "") return "[XX k]";
     n = Number(n);
-    if (n >= 1e6) return (Math.round(n / 1e5) / 10).toString().replace(".", ",") + " M";
-    if (n >= 1000) return Math.round(n / 1000) + " k";
+    if (n >= 1e6) return EN ? (Math.round(n / 1e5) / 10) + "M" : (Math.round(n / 1e5) / 10).toString().replace(".", ",") + " M";
+    if (n >= 1000) return Math.round(n / 1000) + (EN ? "K" : " k");
     return String(n);
   }
   function totalAbos(t) {
@@ -39,7 +58,7 @@
       .toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
   }
   function img(src, alt, vide) {
-    return src ? '<img src="' + esc(src) + '" alt="' + esc(alt) + '" loading="lazy">' : esc(vide || "");
+    return src ? '<img src="' + esc(u(src)) + '" alt="' + esc(alt) + '" loading="lazy">' : esc(vide || "");
   }
   function pastilles(liste, classe) {
     return '<div class="pastilles">' + (liste || []).map(function (p) {
@@ -114,7 +133,7 @@
     while (liste.length && plein.length < 12) plein = plein.concat(liste);
     doubler(marques, plein.map(function (m) {
       var fond = m.fond ? ' style="background:' + esc(m.fond) + ";border-color:" + esc(m.fond) + '"' : "";
-      return '<div class="marque' + (m.remplir ? " marque-pleine" : "") + (m.contour ? " marque-contour" : "") + '"' + fond + ">" + (m.logo ? '<img src="' + esc(m.logo) + '" alt="' + esc(m.nom) + '" decoding="async" width="540" height="216">' : esc(m.nom)) + "</div>";
+      return '<div class="marque' + (m.remplir ? " marque-pleine" : "") + (m.contour ? " marque-contour" : "") + '"' + fond + ">" + (m.logo ? '<img src="' + esc(u(m.logo)) + '" alt="' + esc(m.nom) + '" decoding="async" width="540" height="216">' : esc(m.nom)) + "</div>";
     }).join(""));
   }
 
@@ -128,11 +147,11 @@
   var piste = $("carrousel-talents");
   if (piste) {
     piste.innerHTML = data.talents.map(function (t) {
-      return '<a class="carte-talent carte-roster" href="talents.html#' + slug(t.nom) + '" aria-label="Voir la fiche de ' + esc(t.nom) + '">' +
+      return '<a class="carte-talent carte-roster" href="talents.html#' + slug(t.nom) + '" aria-label="' + tr("Voir la fiche de ", "View the profile of ") + esc(t.nom) + '">' +
         '<div class="carte-roster-photo">' + img(t.photo, "", "") + "</div>" +
         pastilles(t.categories, "pastille-orange") +
         '<div class="carte-roster-texte"><span class="carte-roster-nom">' + esc(t.nom) + "</span>" +
-        '<span class="carte-roster-abos"><strong>' + nombre(totalAbos(t)) + "</strong> abonnés</span></div>" +
+        '<span class="carte-roster-abos"><strong>' + nombre(totalAbos(t)) + "</strong> " + tr("abonnés", "followers") + "</span></div>" +
         "</a>";
     }).join("");
     var fleches = document.querySelectorAll(".fleche");
@@ -158,16 +177,16 @@
 
   /* ---------- Campagnes ---------- */
   function miniature(c) {
-    return img(c.miniature, c.marque + " × " + c.createur, "[Miniature vidéo]");
+    return img(c.miniature, c.marque + " × " + c.createur, tr("[Miniature vidéo]", "[Video thumbnail]"));
   }
   function photoCreateur(nom, chaine) {
     var t = data.talents.filter(function (x) { return x.nom === nom; })[0];
     var src = t && ((chaine && t.photosChaines && t.photosChaines[chaine]) || t.photo);
-    return src ? '<img src="' + esc(src) + '" alt="">' : "";
+    return src ? '<img src="' + esc(u(src)) + '" alt="">' : "";
   }
   function logoMarque(nom) {
     var m = data.marques.filter(function (x) { return x.nom.toLowerCase() === String(nom).toLowerCase(); })[0];
-    return m && m.rond ? '<img class="carte-logo' + (m.contour ? " carte-logo-contour" : "") + '" src="' + esc(m.rond) + '" alt="' + esc(m.nom) + '">' : "";
+    return m && m.rond ? '<img class="carte-logo' + (m.contour ? " carte-logo-contour" : "") + '" src="' + esc(u(m.rond)) + '" alt="' + esc(m.nom) + '">' : "";
   }
   // Marque + créateur toujours sur une seule ligne : on réduit le texte si besoin
   function ajusterTitres() {
@@ -198,7 +217,7 @@
       '<div class="carte-campagne-texte">' + logoMarque(c.marque) +
       '<div class="carte-titre"><span class="carte-marque">' + esc(c.marque) + "</span>" +
       '<span class="pastille-createur">' + photoCreateur(c.createur, c.chaine) + esc(c.createur) + "</span></div>" +
-      '<p class="meta">' + esc(c.format) + " · " + esc(c.date) + "</p>" +
+      '<p class="meta">' + esc(trFormat(c.format)) + " · " + esc(trDate(c.date)) + "</p>" +
       "</div></" + balise + ">";
   }
   // Tri : de la plus récente à la plus ancienne, à partir de la date écrite en toutes lettres ("Février 2026")
@@ -223,7 +242,7 @@
   /* ---------- Page Campagnes : Tout / Par créateur / Par marque ---------- */
   var zone = $("campagnes-zone");
   if (zone) {
-    function pluriel(n) { return n + (n > 1 ? " campagnes" : " campagne"); }
+    function pluriel(n) { return n + (n > 1 ? tr(" campagnes", " campaigns") : tr(" campagne", " campaign")); }
     function grille(liste) {
       return '<div class="grille-campagnes">' + liste.map(carteCampagne).join("") + "</div>";
     }
@@ -240,11 +259,11 @@
     }
     function visuelCreateur(nom, cls) {
       var t = data.talents.filter(function (x) { return x.nom === nom; })[0];
-      return t && t.photo ? '<img class="' + cls + '" src="' + esc(t.photo) + '" alt="">' : "";
+      return t && t.photo ? '<img class="' + cls + '" src="' + esc(u(t.photo)) + '" alt="">' : "";
     }
     function visuelMarque(nom, cls) {
       var m = data.marques.filter(function (x) { return x.nom.toLowerCase() === String(nom).toLowerCase(); })[0];
-      if (m && m.rond) return '<img class="' + cls + (m.contour ? " " + cls + "-contour" : "") + '" src="' + esc(m.rond) + '" alt="">';
+      if (m && m.rond) return '<img class="' + cls + (m.contour ? " " + cls + "-contour" : "") + '" src="' + esc(u(m.rond)) + '" alt="">';
       return "";
     }
     var choix = { createurs: null, marques: null };
@@ -256,8 +275,8 @@
       // Nombre de campagnes : affiché pour les marques seulement
       function compteur(g) { return cle === "marques" ? '<span class="compteur">' + pluriel(g.liste.length) + "</span>" : ""; }
       // Menu de sélection
-      var menu = '<div class="selecteur" role="group" aria-label="Choisir">' +
-        '<button type="button" class="puce puce-texte" data-sel="" aria-pressed="' + (!sel) + '">Tous</button>' +
+      var menu = '<div class="selecteur" role="group" aria-label="' + tr("Choisir", "Choose") + '">' +
+        '<button type="button" class="puce puce-texte" data-sel="" aria-pressed="' + (!sel) + '">' + tr("Tous", "All") + '</button>' +
         groupes.map(function (g) {
           return '<button type="button" class="puce" data-sel="' + esc(g.nom) + '" aria-pressed="' + (sel === g.nom) + '">' +
             visuel(g.nom, "puce-visuel") + "<span>" + esc(g.nom) + "</span></button>";
@@ -274,19 +293,19 @@
       return menu + groupes.map(function (g) {
         return '<section class="groupe"><div class="groupe-entete">' + visuel(g.nom, "groupe-avatar") +
           "<h2>" + esc(g.nom) + "</h2>" + compteur(g) +
-          (g.liste.length > 1 ? '<button type="button" class="tout-voir" data-sel="' + esc(g.nom) + '">Tout voir →</button>' : "") +
+          (g.liste.length > 1 ? '<button type="button" class="tout-voir" data-sel="' + esc(g.nom) + '">' + tr("Tout voir →", "See all →") + '</button>' : "") +
           "</div>" +
           '<div class="rangee">' +
-          '<button class="fleche fleche-rangee fleche-g" type="button" aria-label="Précédent" data-dir="-1"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>' +
+          '<button class="fleche fleche-rangee fleche-g" type="button" aria-label="' + tr("Précédent", "Previous") + '" data-dir="-1"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>' +
           '<div class="rangee-piste">' + g.liste.map(carteCampagne).join("") + "</div>" +
-          '<button class="fleche fleche-rangee fleche-d" type="button" aria-label="Suivant" data-dir="1"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>' +
+          '<button class="fleche fleche-rangee fleche-d" type="button" aria-label="' + tr("Suivant", "Next") + '" data-dir="1"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>' +
           "</div></section>";
       }).join("");
     }
 
     var vues = {
       tout: function () {
-        return parDate.length ? grille(parDate) : '<p class="vide">Les campagnes arrivent bientôt.</p>';
+        return parDate.length ? grille(parDate) : '<p class="vide">' + tr("Les campagnes arrivent bientôt.", "Campaigns coming soon.") + "</p>";
       },
       createurs: function () { return vueGroupes("createurs", "createur", visuelCreateur); },
       marques: function () { return vueGroupes("marques", "marque", visuelMarque); }
@@ -352,17 +371,17 @@
     });
     var catActive = "";
     function afficherRoster() {
-      filtreCat.innerHTML = ['<button type="button" class="puce puce-texte" data-cat="" aria-pressed="' + (!catActive) + '">Tous</button>']
+      filtreCat.innerHTML = ['<button type="button" class="puce puce-texte" data-cat="" aria-pressed="' + (!catActive) + '">' + tr("Tous", "All") + '</button>']
         .concat(categories.map(function (c) {
           return '<button type="button" class="puce puce-texte" data-cat="' + esc(c) + '" aria-pressed="' + (catActive === c) + '">' + esc(c) + "</button>";
         })).join("");
       var liste = catActive ? data.talents.filter(function (t) { return (t.categories || []).indexOf(catActive) >= 0; }) : data.talents;
       roster.innerHTML = liste.map(function (t) {
-        return '<button type="button" class="carte-roster" data-nom="' + esc(t.nom) + '" aria-haspopup="dialog" aria-label="Voir le profil de ' + esc(t.nom) + '">' +
+        return '<button type="button" class="carte-roster" data-nom="' + esc(t.nom) + '" aria-haspopup="dialog" aria-label="' + tr("Voir le profil de ", "View the profile of ") + esc(t.nom) + '">' +
           '<div class="carte-roster-photo">' + img(t.photo, "", "") + "</div>" +
           pastilles(t.categories, "pastille-orange") +
           '<div class="carte-roster-texte"><span class="carte-roster-nom">' + esc(t.nom) + "</span>" +
-          '<span class="carte-roster-abos"><strong>' + nombre(totalAbos(t)) + "</strong> abonnés</span></div>" +
+          '<span class="carte-roster-abos"><strong>' + nombre(totalAbos(t)) + "</strong> " + tr("abonnés", "followers") + "</span></div>" +
           "</button>";
       }).join("");
     }
@@ -386,14 +405,14 @@
         '<div class="fiche-id"><h2 id="fiche-titre">' + esc(t.nom) + "</h2>" +
         pastilles(t.categories, "pastille-orange").replace('<div class="pastilles">', '<div class="pastilles">' + (t.valorantPartner ? badgeValorant() : "")) + "</div></div>" +
         '<div class="fiche-reseaux">' +
-        '<div class="abos-fiche"><strong>' + nombre(totalAbos(t)) + "</strong><span>abonnés cumulés</span></div>" +
+        '<div class="abos-fiche"><strong>' + nombre(totalAbos(t)) + "</strong><span>" + tr("abonnés cumulés", "total followers") + "</span></div>" +
         '<div class="reseaux-liste">' + (t.plateformes || []).map(function (p) {
           var dedans = icone(p.nom, 22) + '<span class="reseau-titre">' + esc(p.compte || p.nom) + "</span><strong>" + nombre(p.abonnes) + "</strong>" + (p.lien ? '<span class="reseau-fleche" aria-hidden="true">→</span>' : "");
           return p.lien ? '<a class="reseau-ligne" href="' + esc(p.lien) + '" target="_blank" rel="noopener">' + dedans + "</a>" : '<div class="reseau-ligne">' + dedans + "</div>";
         }).join("") + "</div></div>" +
-        (siens.length ? '<div class="fiche-campagnes"><h3>Dernières campagnes</h3><div class="fiche-campagnes-liste">' +
+        (siens.length ? '<div class="fiche-campagnes"><h3>' + tr("Dernières campagnes", "Latest campaigns") + '</h3><div class="fiche-campagnes-liste">' +
           siens.slice(0, 3).map(carteCampagne).join("") + "</div>" +
-          (siens.length > 3 ? '<a class="lien-fort" href="campagnes.html#createur-' + slug(t.nom) + '">Voir toutes les campagnes →</a>' : "") + "</div>" : "") +
+          (siens.length > 3 ? '<a class="lien-fort" href="campagnes.html#createur-' + slug(t.nom) + '">' + tr("Voir toutes les campagnes →", "See all campaigns →") + '</a>' : "") + "</div>" : "") +
         "";
       if (dialog.showModal) dialog.showModal(); else dialog.setAttribute("open", "");
       contenu.scrollTop = 0;
@@ -438,6 +457,26 @@
         ["Les bonnes collabs", "Je négocie vos tarifs et je ne garde que les partenariats qui vous ressemblent."],
         ["Zéro prise de tête", "Scripts, planning, facturation : je m’occupe de tout ce qui vous fait perdre du temps."],
         ["Un vrai suivi", "Gifting, événements, conseils : un accompagnement personnalisé, au quotidien."]
+      ]
+    }
+  };
+  if (EN) services = {
+    marques: {
+      intro: "Authentic integrations, from the first idea to the final report.",
+      etapes: [
+        ["Tailored casting", "Together, we find the creators whose world will showcase your product."],
+        ["A message that rings true", "Your brief becomes a natural script in the creator’s own voice, without losing your key messages."],
+        ["End-to-end follow-up", "Planning, approvals, publishing: I handle the whole process with the creator."],
+        ["Concrete results", "30 days after release, you receive a clear report with the campaign’s numbers."]
+      ]
+    },
+    createurs: {
+      intro: "I make your collabs simpler, and your life a little easier too.",
+      etapes: [
+        ["Your inbox", "I reply to the brands that reach out to you, and I pitch new ones."],
+        ["The right collabs", "I negotiate your rates and only keep the partnerships that feel like you."],
+        ["Zero hassle", "Scripts, planning, invoicing: I take care of everything that eats up your time."],
+        ["Real support", "Gifting, events, advice: personal, day-to-day support."]
       ]
     }
   };
