@@ -246,6 +246,10 @@ window.BLOOM = {
     { marque: "SIHOO", createur: "Rojin & Fuziah", format: "Intégration", date: "Décembre 2026", miniature: "images/campagnes/sihoo-rojin-fuziah-2.webp", lien: "https://youtu.be/o00DZiWAzW4" },
     { marque: "Displate", createur: "Rojin & Fuziah", format: "Intégration", date: "Décembre 2026", miniature: "images/campagnes/displate-rojin-fuziah-1.webp", lien: "https://youtu.be/qnBrPQydSmU" },
     { marque: "War Thunder", createur: "Falka", format: "Intégration", date: "Novembre 2026", miniature: "images/campagnes/war-thunder-falka-2.webp", lien: "https://youtu.be/LhBZ3yDL4l8" },
-    { marque: "StarDesk", createur: "Rojin & Fuziah", format: "Intégration", date: "Novembre 2026", miniature: "images/campagnes/stardesk-rojin-fuziah-1.webp", lien: "https://youtu.be/LDxB_O8BVUo", chaine: "Gaming" }
+    { marque: "StarDesk", createur: "Rojin & Fuziah", format: "Intégration", date: "Novembre 2026", miniature: "images/campagnes/stardesk-rojin-fuziah-1.webp", lien: "https://youtu.be/LDxB_O8BVUo", chaine: "Gaming" },
+    { marque: "FlexiSpot", createur: "Rojin & Fuziah", format: "Intégration", date: "Septembre 2026", miniature: "images/campagnes/flexispot-rojin-fuziah-1.webp", lien: "https://youtu.be/bFGCOVW4VSg", chaine: "React" },
+    { marque: "GearUp", createur: "Rojin & Fuziah", format: "Intégration", date: "Mai 2026", miniature: "images/campagnes/gearup-rojin-fuziah-9.webp", lien: "https://youtu.be/KY1vQOe14Tk", chaine: "React" },
+    { marque: "IQUNIX", createur: "Rojin & Fuziah", format: "Intégration", date: "Juin 2026", miniature: "images/campagnes/iqunix-rojin-fuziah-1.webp", lien: "https://youtu.be/JrYT4HTkxLc", chaine: "React" },
+    { marque: "IQUNIX", createur: "Rojin & Fuziah", format: "Intégration", date: "Juin 2026", miniature: "images/campagnes/iqunix-rojin-fuziah-2.webp", lien: "https://youtu.be/mvwrlacgDEc", chaine: "React" }
   ]
 };
