@@ -156,9 +156,10 @@
   function miniature(c) {
     return img(c.miniature, c.marque + " × " + c.createur, "[Miniature vidéo]");
   }
-  function photoCreateur(nom) {
+  function photoCreateur(nom, chaine) {
     var t = data.talents.filter(function (x) { return x.nom === nom; })[0];
-    return t && t.photo ? '<img src="' + esc(t.photo) + '" alt="">' : "";
+    var src = t && ((chaine && t.photosChaines && t.photosChaines[chaine]) || t.photo);
+    return src ? '<img src="' + esc(src) + '" alt="">' : "";
   }
   function logoMarque(nom) {
     var m = data.marques.filter(function (x) { return x.nom.toLowerCase() === String(nom).toLowerCase(); })[0];
@@ -192,7 +193,7 @@
       '<div class="miniature">' + miniature(c) + "</div>" +
       '<div class="carte-campagne-texte">' + logoMarque(c.marque) +
       '<div class="carte-titre"><span class="carte-marque">' + esc(c.marque) + "</span>" +
-      '<span class="pastille-createur">' + photoCreateur(c.createur) + esc(c.createur) + "</span></div>" +
+      '<span class="pastille-createur">' + photoCreateur(c.createur, c.chaine) + esc(c.createur) + "</span></div>" +
       '<p class="meta">' + esc(c.format) + " · " + esc(c.date) + "</p>" +
       "</div></" + balise + ">";
   }

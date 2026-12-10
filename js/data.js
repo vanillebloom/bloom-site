@@ -67,7 +67,9 @@ window.BLOOM = {
         { nom: "YouTube", compte: "Rojin & Fuziah - React", abonnes: 21300, lien: "https://www.youtube.com/@RojinFuziahReact" },
         { nom: "Instagram", compte: "@rojinfuziah", abonnes: 9616, lien: "https://www.instagram.com/rojinfuziah/" }
       ],
-      photo: "images/talents/rojin-fuziah.jpg"
+      photo: "images/talents/rojin-fuziah.jpg",
+      // Photo de la pastille des campagnes selon la chaîne (champ chaine: "Gaming" ou "React" sur la campagne)
+      photosChaines: { Gaming: "images/talents/rojin-fuziah-gaming.jpg", React: "images/talents/rojin-fuziah-react.jpg" }
     },
     {
       nom: "Clinko",
@@ -157,6 +159,7 @@ window.BLOOM = {
      marque   : écrit comme dans la liste des marques ci-dessus (son logo s'affiche tout seul)
      createur : écrit exactement comme le nom du talent (sa photo s'affiche toute seule)
      miniature : ex. "images/campagnes/marque-darick.webp" (format 16:9)
+     chaine : optionnel, "Gaming" ou "React" pour Rojin & Fuziah (photo de la chaîne dans la pastille)
      lien : lien vers la vidéo                                          */
   campagnes: [
     { phare: true, marque: "MaxEsport", createur: "Rojin & Fuziah", format: "Intégration", date: "Février 2026", miniature: "images/campagnes/maxesport-rojin-fuziah.webp", lien: "https://youtu.be/FciGnqLbsUU" },
