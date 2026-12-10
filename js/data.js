@@ -41,7 +41,8 @@ window.BLOOM = {
     { nom: "OperaGX", rond: "images/marques/rond/operagx.jpg" },
     { nom: "MyLOOT", rond: "images/marques/rond/myloot.jpg" },
     { nom: "MYPC", rond: "images/marques/rond/mypc.jpg", contour: true },
-    { nom: "Eneba", logo: "images/marques/eneba.webp", remplir: true, rond: "images/marques/rond/eneba.jpg" }
+    { nom: "Eneba", logo: "images/marques/eneba.webp", remplir: true, rond: "images/marques/rond/eneba.jpg" },
+    { nom: "Zowie", rond: "images/marques/rond/zowie.jpg" }
   ],
 
   /* ---------- BULLES DU HAUT DE L'ACCUEIL ----------
@@ -263,6 +264,7 @@ window.BLOOM = {
     { marque: "MYPC", createur: "Darick", format: "Intégration", date: "Décembre 2026", miniature: "images/campagnes/mypc-darick-1.webp", lien: "https://www.youtube.com/watch?v=Tbd2tzyjfy4" },
     { marque: "AutoFull", createur: "Darick", format: "Intégration", date: "Novembre 2026", miniature: "images/campagnes/autofull-darick-1.webp", lien: "https://www.youtube.com/watch?v=GVoH0jh7wwI" },
     { marque: "MaxEsport", createur: "Darick", format: "Intégration", date: "Novembre 2026", miniature: "images/campagnes/maxesport-darick-1.webp", lien: "https://www.youtube.com/watch?v=L5ybZYm6zeA" },
-    { marque: "MaxEsport", createur: "Ilazt", format: "Intégration", date: "Novembre 2026", miniature: "images/campagnes/maxesport-ilazt-1.webp", lien: "https://www.youtube.com/watch?v=GoY2bgXkTjc" }
+    { marque: "MaxEsport", createur: "Ilazt", format: "Intégration", date: "Novembre 2026", miniature: "images/campagnes/maxesport-ilazt-1.webp", lien: "https://www.youtube.com/watch?v=GoY2bgXkTjc" },
+    { marque: "Zowie", createur: "Rojin & Fuziah", format: "Vidéo courte", date: "Novembre 2026", miniature: "images/campagnes/zowie-rojin-fuziah-1.webp", lien: "https://www.tiktok.com/@rojin_x_fuziahvlr/video/7712894640856321302" }
   ]
 };
