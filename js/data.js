@@ -254,6 +254,7 @@ window.BLOOM = {
     { marque: "GearUp", createur: "Rojin & Fuziah", format: "Intégration", date: "Mai 2026", miniature: "images/campagnes/gearup-rojin-fuziah-9.webp", lien: "https://youtu.be/KY1vQOe14Tk", chaine: "React" },
     { marque: "IQUNIX", createur: "Rojin & Fuziah", format: "Intégration", date: "Juin 2026", miniature: "images/campagnes/iqunix-rojin-fuziah-1.webp", lien: "https://youtu.be/JrYT4HTkxLc", chaine: "React" },
     { marque: "IQUNIX", createur: "Rojin & Fuziah", format: "Intégration", date: "Juin 2026", miniature: "images/campagnes/iqunix-rojin-fuziah-2.webp", lien: "https://youtu.be/mvwrlacgDEc", chaine: "React" },
-    { marque: "GearUp", createur: "Brams", format: "Intégration", date: "Décembre 2026", miniature: "images/campagnes/gearup-brams-1.webp", lien: "https://youtu.be/7U7u56XbJJ0" }
+    { marque: "GearUp", createur: "Brams", format: "Intégration", date: "Décembre 2026", miniature: "images/campagnes/gearup-brams-1.webp", lien: "https://youtu.be/7U7u56XbJJ0" },
+    { marque: "RayNeo", createur: "Clinko", format: "Intégration", date: "Novembre 2026", miniature: "images/campagnes/rayneo-clinko-1.webp", lien: "https://youtu.be/RrGNV75oEHo" }
   ]
 };
