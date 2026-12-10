@@ -384,7 +384,7 @@
         '<div class="fiche-haut">' +
         '<div class="photo-ronde">' + img(t.photo, t.nom, "[Photo]") + "</div>" +
         '<div class="fiche-id"><h2 id="fiche-titre">' + esc(t.nom) + "</h2>" +
-        pastilles(t.categories, "pastille-orange").replace(/<\/div>$/, (t.valorantPartner ? badgeValorant() : "") + "</div>") + "</div></div>" +
+        pastilles(t.categories, "pastille-orange").replace('<div class="pastilles">', '<div class="pastilles">' + (t.valorantPartner ? badgeValorant() : "")) + "</div></div>" +
         '<div class="fiche-reseaux">' +
         '<div class="abos-fiche"><strong>' + nombre(totalAbos(t)) + "</strong><span>abonnés cumulés</span></div>" +
         '<div class="reseaux-liste">' + (t.plateformes || []).map(function (p) {
