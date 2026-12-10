@@ -262,6 +262,7 @@ window.BLOOM = {
     { marque: "Eneba", createur: "Clinko", format: "Intégration", date: "Novembre 2026", miniature: "images/campagnes/eneba-clinko-6.webp", lien: "https://youtu.be/A5mPJQsNaxY", chaine: "Clinko TV" },
     { marque: "MYPC", createur: "Darick", format: "Intégration", date: "Décembre 2026", miniature: "images/campagnes/mypc-darick-1.webp", lien: "https://www.youtube.com/watch?v=Tbd2tzyjfy4" },
     { marque: "AutoFull", createur: "Darick", format: "Intégration", date: "Novembre 2026", miniature: "images/campagnes/autofull-darick-1.webp", lien: "https://www.youtube.com/watch?v=GVoH0jh7wwI" },
-    { marque: "MaxEsport", createur: "Darick", format: "Intégration", date: "Novembre 2026", miniature: "images/campagnes/maxesport-darick-1.webp", lien: "https://www.youtube.com/watch?v=L5ybZYm6zeA" }
+    { marque: "MaxEsport", createur: "Darick", format: "Intégration", date: "Novembre 2026", miniature: "images/campagnes/maxesport-darick-1.webp", lien: "https://www.youtube.com/watch?v=L5ybZYm6zeA" },
+    { marque: "MaxEsport", createur: "Ilazt", format: "Intégration", date: "Novembre 2026", miniature: "images/campagnes/maxesport-ilazt-1.webp", lien: "https://www.youtube.com/watch?v=GoY2bgXkTjc" }
   ]
 };
