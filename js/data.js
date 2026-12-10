@@ -33,6 +33,7 @@ window.BLOOM = {
     { nom: "Raid Shadow", logo: "images/marques/raid.webp", remplir: true, contour: true, rond: "images/marques/rond/raid-shadow-legends.jpg" },
     { nom: "IQUNIX", logo: "images/marques/iqunix.webp", remplir: true, rond: "images/marques/rond/iqunix.jpg" },
     { nom: "SteelSeries", logo: "images/marques/steelseries.webp", remplir: true, rond: "images/marques/rond/steelseries.jpg" },
+    { nom: "Displate", logo: "images/marques/displate.webp", remplir: true, contour: true, rond: "images/marques/rond/displate.jpg" },
     // Marques sans logo sur l'accueil : seulement le rond de la page Campagnes
     { nom: "OperaGX", rond: "images/marques/rond/operagx.jpg" },
     { nom: "MyLOOT", rond: "images/marques/rond/myloot.jpg" },
@@ -234,6 +235,11 @@ window.BLOOM = {
     { marque: "MyLOOT", createur: "Rojin & Fuziah", format: "Vidéo courte", date: "Octobre 2026", miniature: "images/campagnes/myloot-rojin-fuziah-6.webp", lien: "https://www.tiktok.com/@rojin_x_fuziahvlr/video/7701752618778905878" },
     { marque: "MyLOOT", createur: "Rojin & Fuziah", format: "Vidéo courte", date: "Novembre 2026", miniature: "images/campagnes/myloot-rojin-fuziah-7.webp", lien: "https://www.tiktok.com/@rojin_x_fuziahvlr/video/7703193502003252502" },
     { marque: "MaxEsport", createur: "Rojin & Fuziah", format: "Intégration", date: "Novembre 2026", miniature: "images/campagnes/maxesport-rojin-fuziah-5.webp", lien: "https://youtu.be/FFn9UKwzc3o" },
-    { marque: "Logitech G", createur: "Darick", format: "Vidéo courte", date: "Octobre 2026", miniature: "images/campagnes/logitech-darick-1.webp", lien: "https://www.youtube.com/shorts/2-kuWNQhbEQ" }
+    { marque: "Logitech G", createur: "Darick", format: "Vidéo courte", date: "Octobre 2026", miniature: "images/campagnes/logitech-darick-1.webp", lien: "https://www.youtube.com/shorts/2-kuWNQhbEQ" },
+    { marque: "GearUp", createur: "Rojin & Fuziah", format: "Intégration", date: "Novembre 2026", miniature: "images/campagnes/gearup-rojin-fuziah-8.webp", lien: "https://youtu.be/0_ThS7lTxqw" },
+    { marque: "MYPC", createur: "Rojin & Fuziah", format: "Intégration", date: "Novembre 2026", miniature: "images/campagnes/mypc-rojin-fuziah-2.webp", lien: "https://youtu.be/SS6g6K7f-3s" },
+    { marque: "AutoFull", createur: "Rojin & Fuziah", format: "Intégration", date: "Novembre 2026", miniature: "images/campagnes/autofull-rojin-fuziah-4.webp", lien: "https://youtu.be/yJ6sJqp4dOo" },
+    { marque: "SIHOO", createur: "Rojin & Fuziah", format: "Intégration", date: "Décembre 2026", miniature: "images/campagnes/sihoo-rojin-fuziah-2.webp", lien: "https://youtu.be/o00DZiWAzW4" },
+    { marque: "Displate", createur: "Rojin & Fuziah", format: "Intégration", date: "Décembre 2026", miniature: "images/campagnes/displate-rojin-fuziah-1.webp", lien: "https://youtu.be/qnBrPQydSmU" }
   ]
 };
