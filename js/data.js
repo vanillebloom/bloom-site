@@ -268,6 +268,7 @@ window.BLOOM = {
     { marque: "Zowie", createur: "Rojin & Fuziah", format: "Vidéo courte", date: "Novembre 2026", miniature: "images/campagnes/zowie-rojin-fuziah-1.webp", lien: "https://www.tiktok.com/@rojin_x_fuziahvlr/video/7712894640856321302" },
     { marque: "MaxEsport", createur: "Nasse", format: "Intégration", date: "Novembre 2026", miniature: "images/campagnes/maxesport-nasse-1.webp", lien: "https://www.youtube.com/watch?v=Ml58gydMzfw" },
     { marque: "AutoFull", createur: "Rojin & Fuziah", format: "Vidéo courte", date: "Novembre 2026", miniature: "images/campagnes/autofull-rojin-fuziah-5.webp", lien: "https://www.tiktok.com/@rojin_x_fuziahvlr/video/7713796586299526422" },
-    { marque: "Air Up", createur: "Rojin & Fuziah", format: "Vidéo courte", date: "Novembre 2026", miniature: "images/campagnes/airup-rojin-fuziah-1.webp", lien: "https://www.tiktok.com/@rojin_x_fuziahvlr/video/7711440558266354966" }
+    { marque: "Air Up", createur: "Rojin & Fuziah", format: "Vidéo courte", date: "Novembre 2026", miniature: "images/campagnes/airup-rojin-fuziah-1.webp", lien: "https://www.tiktok.com/@rojin_x_fuziahvlr/video/7711440558266354966" },
+    { marque: "Air Up", createur: "M2zoo", format: "Vidéo courte", date: "Novembre 2026", miniature: "images/campagnes/airup-m2zoo-1.webp", lien: "https://www.tiktok.com/@m2zoo_/video/7709566207724145953" }
   ]
 };
