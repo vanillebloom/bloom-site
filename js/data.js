@@ -265,6 +265,7 @@ window.BLOOM = {
     { marque: "AutoFull", createur: "Darick", format: "Intégration", date: "Novembre 2026", miniature: "images/campagnes/autofull-darick-1.webp", lien: "https://www.youtube.com/watch?v=GVoH0jh7wwI" },
     { marque: "MaxEsport", createur: "Darick", format: "Intégration", date: "Novembre 2026", miniature: "images/campagnes/maxesport-darick-1.webp", lien: "https://www.youtube.com/watch?v=L5ybZYm6zeA" },
     { marque: "MaxEsport", createur: "Ilazt", format: "Intégration", date: "Novembre 2026", miniature: "images/campagnes/maxesport-ilazt-1.webp", lien: "https://www.youtube.com/watch?v=GoY2bgXkTjc" },
-    { marque: "Zowie", createur: "Rojin & Fuziah", format: "Vidéo courte", date: "Novembre 2026", miniature: "images/campagnes/zowie-rojin-fuziah-1.webp", lien: "https://www.tiktok.com/@rojin_x_fuziahvlr/video/7712894640856321302" }
+    { marque: "Zowie", createur: "Rojin & Fuziah", format: "Vidéo courte", date: "Novembre 2026", miniature: "images/campagnes/zowie-rojin-fuziah-1.webp", lien: "https://www.tiktok.com/@rojin_x_fuziahvlr/video/7712894640856321302" },
+    { marque: "MaxEsport", createur: "Nasse", format: "Intégration", date: "Novembre 2026", miniature: "images/campagnes/maxesport-nasse-1.webp", lien: "https://www.youtube.com/watch?v=Ml58gydMzfw" }
   ]
 };
