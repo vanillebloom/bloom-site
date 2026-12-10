@@ -46,6 +46,10 @@
       return '<span class="pastille' + (classe ? " " + classe : "") + '">' + esc(p) + "</span>";
     }).join("") + "</div>";
   }
+  // Pastille « Valorant Partner » (champ valorantPartner: true sur le talent)
+  function badgeValorant() {
+    return '<span class="pastille pastille-valorant"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><g fill="#FF4655"><circle cx="12" cy="12" r="7.6"/><circle cx="12" cy="5.6" r="4.1"/><circle cx="16.5" cy="7.5" r="4.1"/><circle cx="18.4" cy="12" r="4.1"/><circle cx="16.5" cy="16.5" r="4.1"/><circle cx="12" cy="18.4" r="4.1"/><circle cx="7.5" cy="16.5" r="4.1"/><circle cx="5.6" cy="12" r="4.1"/><circle cx="7.5" cy="7.5" r="4.1"/></g><path d="M8.3 12.3l2.5 2.5 4.9-5" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Valorant Partner</span>';
+  }
   function doubler(el, html, classeGroupe) {
     // Deux copies identiques pour un défilement sans coupure
     el.innerHTML =
@@ -380,7 +384,7 @@
         '<div class="fiche-haut">' +
         '<div class="photo-ronde">' + img(t.photo, t.nom, "[Photo]") + "</div>" +
         '<div class="fiche-id"><h2 id="fiche-titre">' + esc(t.nom) + "</h2>" +
-        pastilles(t.categories, "pastille-orange") + "</div></div>" +
+        pastilles(t.categories, "pastille-orange").replace(/<\/div>$/, (t.valorantPartner ? badgeValorant() : "") + "</div>") + "</div></div>" +
         '<div class="fiche-reseaux">' +
         '<div class="abos-fiche"><strong>' + nombre(totalAbos(t)) + "</strong><span>abonnés cumulés</span></div>" +
         '<div class="reseaux-liste">' + (t.plateformes || []).map(function (p) {

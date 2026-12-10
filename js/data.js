@@ -61,6 +61,7 @@ window.BLOOM = {
   talents: [
     {
       nom: "Rojin & Fuziah",
+      valorantPartner: true,
       categories: ["Valorant", "React", "Multigaming"],
       plateformes: [
         { nom: "YouTube", compte: "Rojin & Fuziah - Valorant", abonnes: 131000, lien: "https://www.youtube.com/@RojinFuziahVLR" },
@@ -103,6 +104,7 @@ window.BLOOM = {
     },
     {
       nom: "Falka",
+      valorantPartner: true,
       categories: ["Valorant"],
       plateformes: [
         { nom: "TikTok", compte: "@falkalive", abonnes: 345400, lien: "https://www.tiktok.com/@falkalive" },
@@ -125,6 +127,7 @@ window.BLOOM = {
     },
     {
       nom: "M2zoo",
+      valorantPartner: true,
       categories: ["Valorant"],
       plateformes: [
         { nom: "TikTok", compte: "@m2zoo_", abonnes: 54400, lien: "https://www.tiktok.com/@m2zoo_" },

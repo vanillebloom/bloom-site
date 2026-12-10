@@ -302,6 +302,8 @@ a.carte-talent:hover .photo-ronde { box-shadow: 0 0 0 3px var(--orange-vif); }
 .pastilles { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; }
 .pastille { background: var(--bleu); font-size: 13px; font-weight: 600; padding: 5px 12px; border-radius: var(--pill); }
 .pastille-orange { background: var(--orange-doux); color: var(--noir); }
+.pastille-valorant { display: inline-flex; align-items: center; gap: 6px; padding-left: 7px; background: #0F1923; color: #ECE8E1; }
+.pastille-valorant svg { flex: none; }
 .centre { display: flex; justify-content: center; padding: 0 24px; }
 
 /* Campagnes */
