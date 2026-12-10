@@ -240,6 +240,7 @@ window.BLOOM = {
     { marque: "MYPC", createur: "Rojin & Fuziah", format: "Intégration", date: "Novembre 2026", miniature: "images/campagnes/mypc-rojin-fuziah-2.webp", lien: "https://youtu.be/SS6g6K7f-3s" },
     { marque: "AutoFull", createur: "Rojin & Fuziah", format: "Intégration", date: "Novembre 2026", miniature: "images/campagnes/autofull-rojin-fuziah-4.webp", lien: "https://youtu.be/yJ6sJqp4dOo" },
     { marque: "SIHOO", createur: "Rojin & Fuziah", format: "Intégration", date: "Décembre 2026", miniature: "images/campagnes/sihoo-rojin-fuziah-2.webp", lien: "https://youtu.be/o00DZiWAzW4" },
-    { marque: "Displate", createur: "Rojin & Fuziah", format: "Intégration", date: "Décembre 2026", miniature: "images/campagnes/displate-rojin-fuziah-1.webp", lien: "https://youtu.be/qnBrPQydSmU" }
+    { marque: "Displate", createur: "Rojin & Fuziah", format: "Intégration", date: "Décembre 2026", miniature: "images/campagnes/displate-rojin-fuziah-1.webp", lien: "https://youtu.be/qnBrPQydSmU" },
+    { marque: "War Thunder", createur: "Falka", format: "Intégration", date: "Novembre 2026", miniature: "images/campagnes/war-thunder-falka-2.webp", lien: "https://youtu.be/LhBZ3yDL4l8" }
   ]
 };
