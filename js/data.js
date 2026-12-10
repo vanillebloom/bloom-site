@@ -36,7 +36,6 @@ window.BLOOM = {
     { nom: "SteelSeries", logo: "images/marques/steelseries.webp", remplir: true, rond: "images/marques/rond/steelseries.jpg" },
     { nom: "Displate", logo: "images/marques/displate.webp", remplir: true, contour: true, rond: "images/marques/rond/displate.jpg" },
     { nom: "RayNeo", logo: "images/marques/rayneo.webp", remplir: true, contour: true, rond: "images/marques/rond/rayneo.jpg" },
-    { nom: "GravaStar", logo: "images/marques/gravastar.webp", remplir: true, rond: "images/marques/rond/gravastar.jpg" },
     // Marques sans logo sur l'accueil : seulement le rond de la page Campagnes
     { nom: "OperaGX", rond: "images/marques/rond/operagx.jpg" },
     { nom: "MyLOOT", rond: "images/marques/rond/myloot.jpg" },
