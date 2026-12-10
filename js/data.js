@@ -149,6 +149,7 @@ window.BLOOM = {
     },
     {
       nom: "Brams",
+      valorantPartner: true,
       categories: ["Valorant"],
       plateformes: [
         { nom: "TikTok", compte: "@bramsbewz", abonnes: 39700, lien: "https://www.tiktok.com/@bramsbewz" },
