@@ -29,6 +29,7 @@ window.BLOOM = {
     { nom: "Air Up", logo: "images/marques/airup.webp", remplir: true, rond: "images/marques/rond/air-up.jpg" },
     { nom: "Surfshark", logo: "images/marques/surfshark.webp", remplir: true, rond: "images/marques/rond/surfshark.jpg" },
     { nom: "Holy", logo: "images/marques/holy.webp", remplir: true, rond: "images/marques/rond/holy.jpg" },
+    { nom: "StarDesk", logo: "images/marques/stardesk.webp", remplir: true, contour: true, rond: "images/marques/rond/stardesk.jpg" },
     { nom: "GearUp", logo: "images/marques/gearup.webp", remplir: true, rond: "images/marques/rond/gearup.jpg" },
     { nom: "Raid Shadow", logo: "images/marques/raid.webp", remplir: true, contour: true, rond: "images/marques/rond/raid-shadow-legends.jpg" },
     { nom: "IQUNIX", logo: "images/marques/iqunix.webp", remplir: true, rond: "images/marques/rond/iqunix.jpg" },
@@ -244,6 +245,7 @@ window.BLOOM = {
     { marque: "AutoFull", createur: "Rojin & Fuziah", format: "Intégration", date: "Novembre 2026", miniature: "images/campagnes/autofull-rojin-fuziah-4.webp", lien: "https://youtu.be/yJ6sJqp4dOo" },
     { marque: "SIHOO", createur: "Rojin & Fuziah", format: "Intégration", date: "Décembre 2026", miniature: "images/campagnes/sihoo-rojin-fuziah-2.webp", lien: "https://youtu.be/o00DZiWAzW4" },
     { marque: "Displate", createur: "Rojin & Fuziah", format: "Intégration", date: "Décembre 2026", miniature: "images/campagnes/displate-rojin-fuziah-1.webp", lien: "https://youtu.be/qnBrPQydSmU" },
-    { marque: "War Thunder", createur: "Falka", format: "Intégration", date: "Novembre 2026", miniature: "images/campagnes/war-thunder-falka-2.webp", lien: "https://youtu.be/LhBZ3yDL4l8" }
+    { marque: "War Thunder", createur: "Falka", format: "Intégration", date: "Novembre 2026", miniature: "images/campagnes/war-thunder-falka-2.webp", lien: "https://youtu.be/LhBZ3yDL4l8" },
+    { marque: "StarDesk", createur: "Rojin & Fuziah", format: "Intégration", date: "Novembre 2026", miniature: "images/campagnes/stardesk-rojin-fuziah-1.webp", lien: "https://youtu.be/LDxB_O8BVUo", chaine: "Gaming" }
   ]
 };
