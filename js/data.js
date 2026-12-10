@@ -83,7 +83,9 @@ window.BLOOM = {
         { nom: "YouTube", compte: "Clinko React", abonnes: 25000, lien: "https://www.youtube.com/@ClinkoReact" },
         { nom: "Instagram", compte: "@clinkoo", abonnes: 20791, lien: "https://www.instagram.com/clinkoo/" }
       ],
-      photo: "images/talents/clinko.jpg"
+      photo: "images/talents/clinko.jpg",
+      // Photo de la pastille des campagnes selon la chaîne (champ chaine: "Clinko TV" sur la campagne)
+      photosChaines: { "Clinko TV": "images/talents/clinko-tv.jpg" }
     },
     {
       nom: "Darick",
