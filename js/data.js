@@ -257,6 +257,7 @@ window.BLOOM = {
     { marque: "GearUp", createur: "Brams", format: "Intégration", date: "Décembre 2026", miniature: "images/campagnes/gearup-brams-1.webp", lien: "https://youtu.be/7U7u56XbJJ0" },
     { marque: "RayNeo", createur: "Clinko", format: "Intégration", date: "Novembre 2026", miniature: "images/campagnes/rayneo-clinko-1.webp", lien: "https://youtu.be/RrGNV75oEHo" },
     { marque: "Eneba", createur: "Clinko", format: "Intégration", date: "Novembre 2026", miniature: "images/campagnes/eneba-clinko-5.webp", lien: "https://youtu.be/itN7wvNRX0Q", chaine: "Clinko TV" },
-    { marque: "RayNeo", createur: "Clinko", format: "Intégration", date: "Novembre 2026", miniature: "images/campagnes/rayneo-clinko-2.webp", lien: "https://youtu.be/3zHxuAwAd-8", chaine: "Clinko TV" }
+    { marque: "RayNeo", createur: "Clinko", format: "Intégration", date: "Novembre 2026", miniature: "images/campagnes/rayneo-clinko-2.webp", lien: "https://youtu.be/3zHxuAwAd-8", chaine: "Clinko TV" },
+    { marque: "Eneba", createur: "Clinko", format: "Intégration", date: "Novembre 2026", miniature: "images/campagnes/eneba-clinko-6.webp", lien: "https://youtu.be/A5mPJQsNaxY", chaine: "Clinko TV" }
   ]
 };
