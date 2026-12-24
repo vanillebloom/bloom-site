@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bloom - Le roster de Vanille Pois</title>
+  <meta name="description" content="Les créateurs gaming représentés par Vanille Pois, talent manager.">
+  <meta name="robots" content="noindex">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Bloom - Le roster de Vanille Pois">
+  <meta property="og:description" content="Les créateurs gaming représentés par Vanille Pois, talent manager.">
+  <meta property="og:url" content="https://bloomtalent.fr/roster/">
+  <meta property="og:image" content="https://bloomtalent.fr/images/partage.jpg">
+  <meta name="theme-color" content="#CAECFF">
+  <link rel="icon" type="image/png" href="/images/logos/favicon.png">
+  <style>
+    @font-face{font-family:"Outfit";src:url(/fonts/outfit-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
+    @font-face{font-family:"Outfit";src:url(/fonts/outfit-latin-600-normal.woff2) format("woff2");font-weight:500 600;font-display:swap}
+    @font-face{font-family:"Outfit";src:url(/fonts/outfit-latin-700-normal.woff2) format("woff2");font-weight:700 800;font-display:swap}
+    :root{--orange:#FF4200;--bleu:#CAECFF;--noir:#000;--gris:#5C5C5C}
+    *{box-sizing:border-box}
+    html{background:var(--bleu)}
+    body{margin:0;font-family:"Outfit",system-ui,sans-serif;color:var(--noir);-webkit-font-smoothing:antialiased}
+    a{color:var(--noir);text-decoration:none}
+    a:focus-visible,button:focus-visible{outline:3px solid var(--orange);outline-offset:3px}
+    main{max-width:460px;margin:0 auto;padding:28px 18px 40px;display:flex;flex-direction:column;gap:16px}
+
+    .tete{display:flex;flex-direction:column;align-items:center;gap:6px;text-align:center;padding-top:6px}
+    .tete .logo{width:150px;height:auto}
+    .tete h1{margin:4px 0 0;font-size:22px;font-weight:700}
+    .tete p{margin:0;font-size:15px;color:var(--gris);font-weight:500}
+
+    .langue{position:absolute;top:16px;right:16px;display:inline-flex;gap:2px;padding:4px;background:#fff;border-radius:999px}
+    .langue button{border:0;background:transparent;font:600 13px "Outfit",sans-serif;padding:6px 10px;border-radius:999px;cursor:pointer;color:var(--noir)}
+    .langue button[aria-pressed="true"]{background:var(--noir);color:#fff}
+    main{position:relative}
+    .chiffres{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+    .chiffre{background:#fff;border-radius:16px;padding:12px 6px;text-align:center}
+    .chiffre strong{display:block;font-size:24px;font-weight:800;line-height:1.1;color:var(--orange)}
+    .chiffre span{font-size:12.5px;font-weight:600;color:var(--gris)}
+
+    .contacts{display:flex;gap:8px}
+    .contacts a,.contacts button{flex:1;display:flex;align-items:center;justify-content:center;gap:7px;min-height:46px;border-radius:999px;font:600 14px "Outfit",sans-serif;border:0;cursor:pointer}
+    .c-noir{background:var(--noir);color:#fff;flex:1.35 !important}.c-noir:hover{color:#fff}
+    .c-blanc{background:#fff;color:var(--noir)}
+
+    h2{margin:10px 0 0;font-size:18px;font-weight:700;display:flex;align-items:center;justify-content:space-between}
+    h2 small{font-size:13px;font-weight:600;color:var(--gris)}
+    .roster{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+    .carte{display:flex;flex-direction:column;background:#fff;border-radius:20px;overflow:hidden;transition:transform .12s}
+    .carte:hover{transform:translateY(-2px)}
+    .carte .photo{position:relative;aspect-ratio:1/1;background:#eee}
+    .carte .photo img{width:100%;height:100%;object-fit:cover;display:block}
+    .carte .infos{padding:10px 12px 12px;display:flex;flex-direction:column;gap:5px}
+    .carte .nom{font-size:16px;font-weight:700;line-height:1.15}
+    .carte .abos{font-size:13px;font-weight:600;color:var(--gris)}
+    .carte .abos b{color:var(--orange);font-weight:800}
+    .carte .cats{display:flex;flex-wrap:wrap;gap:4px}
+    .carte .cats span{font-size:11px;font-weight:600;padding:2px 8px;border-radius:999px;background:#FFE3D6;color:#B32E00}
+    .carte .resx{display:flex;gap:5px;margin-top:2px}
+    .carte .resx span{width:22px;height:22px;border-radius:7px;display:flex;align-items:center;justify-content:center}
+
+    .pied{text-align:center;font-size:13px;color:var(--gris);font-weight:500}
+    .pied a{text-decoration:underline;color:var(--noir)}
+
+    .vp-coin{position:absolute;top:0;right:0;font-size:9.5px;font-weight:700;letter-spacing:.3px;text-transform:uppercase;padding:5px 9px;background:#FF4655;color:#fff;border-bottom-left-radius:12px}
+    dialog{border:0;border-radius:24px;padding:22px;text-align:center;max-width:320px}
+    dialog::backdrop{background:rgba(0,0,0,.55)}
+    dialog img{width:240px;height:240px;display:block;margin:0 auto}
+    dialog p{margin:10px 0 14px;font-weight:600}
+    dialog button{border:0;border-radius:999px;background:var(--noir);color:#fff;font:600 14px "Outfit",sans-serif;padding:10px 22px;cursor:pointer}
+    @media (prefers-reduced-motion:reduce){.carte{transition:none}}
+  </style>
+</head>
+<body>
+<main>
+  <div class="langue" role="group" aria-label="Langue"><button type="button" data-l="fr">FR</button><button type="button" data-l="en">EN</button></div>
+  <header class="tete" style="padding-top:34px">
+    <img class="logo" src="/images/logos/bloom-noir.png" width="906" height="452" alt="Bloom">
+  </header>
+
+  <section class="chiffres" aria-label="En chiffres">
+    <div class="chiffre"><strong id="total">2,4M</strong><span data-fr="abonnés cumulés" data-en="combined followers">abonnés cumulés</span></div>
+    <div class="chiffre"><strong>190+</strong><span data-fr="collabs en 2026" data-en="brand deals in 2026">collabs en 2026</span></div>
+  </section>
+
+  <div class="contacts">
+    <a class="c-noir" href="mailto:vanille@bloomtalent.fr">
+      <svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="M3.5 6.5L12 13l8.5-6.5"/></svg><span data-fr="Me contacter" data-en="Contact me">Me contacter</span></a>
+    <a class="c-blanc" href="https://www.linkedin.com/in/vanille-pois/" target="_blank" rel="noopener">LinkedIn</a>
+    <button class="c-blanc" type="button" id="btn-qr" aria-haspopup="dialog">QR code</button>
+  </div>
+
+  <h2><span data-fr="Le roster" data-en="The roster">Le roster</span> <small data-fr="Touchez un créateur" data-en="Tap a creator">Touchez un créateur</small></h2>
+  <div class="roster" id="roster"></div>
+
+  <p class="pied"><span data-fr="Plus de détails sur" data-en="More on">Plus de détails sur</span> <a href="/" id="lien-site">bloomtalent.fr</a></p>
+</main>
+
+<dialog id="qr" aria-labelledby="qr-titre">
+  <img src="qr.png" width="240" height="240" alt="QR code vers bloomtalent.fr/roster">
+  <p id="qr-titre" data-fr="Scannez pour garder le roster" data-en="Scan to keep the roster">Scannez pour garder le roster</p>
+  <button type="button" id="qr-fermer" data-fr="Fermer" data-en="Close">Fermer</button>
+</dialog>
+
+<script src="/js/data.js"></script>
+<script>
+(function () {
+  var B = window.BLOOM || {};
+  var lang = "fr";
+  try { lang = localStorage.getItem("bloom-lang") || ((navigator.language || "fr").slice(0, 2) === "fr" ? "fr" : "en"); } catch (e) {}
+  var T = function (fr, en) { return lang === "en" ? en : fr; };
+  var pages = { "Rojin & Fuziah": "/rojin-fuziah/", "M2zoo": "/m2zoo/", "Darick": "/darick/" };
+  var couleurs = { YouTube: "#FF0000", TikTok: "#000000", Twitch: "#9146FF", Instagram: "#E1306C", Spotify: "#1DB954", X: "#000000", Kick: "#53FC18" };
+  var ico = {
+    YouTube: '<svg width="11" height="11" viewBox="0 0 24 24" fill="#fff"><path d="M8 5.5v13l10.5-6.5z"/></svg>',
+    TikTok: '<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3v11.5a3.5 3.5 0 1 1-3.5-3.5"/><path d="M14 3c.5 2.6 2.4 4.4 5 4.6"/></svg>',
+    Twitch: '<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 3h16v11l-4 4h-4l-3 3v-3H4z"/><path d="M11 8v4M16 8v4"/></svg>',
+    Instagram: '<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/></svg>'
+  };
+  var fmt = function (n) { return n >= 1e6 ? (Math.round(n / 1e5) / 10).toString().replace(".", lang === "en" ? "." : ",") + "M" : Math.round(n / 1000) + "k"; };
+  var esc = function (s) { return String(s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); };
+  var talents = (B.talents || []).map(function (t) {
+    var total = (t.plateformes || []).reduce(function (s, p) { return s + (Number(p.abonnes) || 0); }, 0);
+    return { t: t, total: total };
+  });
+  var grand = talents.reduce(function (s, x) { return s + x.total; }, 0);
+  if (talents.length) {
+    document.getElementById("total").textContent = fmt(grand);
+  }
+  function rendre() {
+  if (talents.length) document.getElementById("total").textContent = fmt(grand);
+  document.documentElement.lang = lang;
+  document.querySelectorAll("[data-fr]").forEach(function (el) { el.textContent = el.getAttribute("data-" + lang); });
+  document.querySelectorAll(".langue button").forEach(function (b) { b.setAttribute("aria-pressed", b.getAttribute("data-l") === lang ? "true" : "false"); });
+  document.getElementById("lien-site").href = lang === "en" ? "/en/" : "/";
+  document.getElementById("roster").innerHTML = talents.map(function (x) {
+    var t = x.t, href = pages[t.nom] || (lang === "en" ? "/en/talents.html" : "/talents.html");
+    var resx = [];
+    (t.plateformes || []).forEach(function (p) { if (resx.indexOf(p.nom) < 0) resx.push(p.nom); });
+    return '<a class="carte" href="' + href + '">' +
+      '<span class="photo"><img src="/' + esc(t.photo) + '" alt="" loading="lazy">' +
+      (t.valorantPartner ? '<span class="vp-coin">Valorant Partner</span>' : '') +
+      '</span><span class="infos"><span class="nom">' + esc(t.nom) + '</span>' +
+      '<span class="abos"><b>' + fmt(x.total) + '</b> ' + T('abonnés','followers') + '</span>' +
+      '<span class="cats">' + (t.categories || []).map(function (c) { return '<span>' + esc(c) + '</span>'; }).join("") + '</span>' +
+      '<span class="resx" aria-label="' + esc(resx.join(", ")) + '">' + resx.map(function (r) { return '<span style="background:' + (couleurs[r] || "#999") + '" title="' + esc(r) + '">' + (ico[r] || '') + '</span>'; }).join("") + '</span>' +
+      '</span></a>';
+  }).join("");
+  }
+  rendre();
+  document.querySelectorAll(".langue button").forEach(function (b) { b.addEventListener("click", function () { lang = b.getAttribute("data-l"); try { localStorage.setItem("bloom-lang", lang); } catch (e) {} rendre(); }); });
+
+  var d = document.getElementById("qr");
+  document.getElementById("btn-qr").addEventListener("click", function () { d.showModal(); });
+  document.getElementById("qr-fermer").addEventListener("click", function () { d.close(); });
+})();
+</script>
+</body>
+</html>
