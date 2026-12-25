@@ -39,11 +39,9 @@
     .chiffre strong{display:block;font-size:24px;font-weight:800;line-height:1.1;color:var(--orange)}
     .chiffre span{font-size:12.5px;font-weight:600;color:var(--gris)}
 
-    .contacts{display:flex;gap:8px}
-    .contacts a,.contacts button{flex:1;display:flex;align-items:center;justify-content:center;gap:7px;min-height:46px;border-radius:999px;font:600 14px "Outfit",sans-serif;border:0;cursor:pointer}
-    .c-noir{background:var(--noir);color:#fff;flex:1.35 !important}.c-noir:hover{color:#fff}
-    .c-blanc{background:#fff;color:var(--noir)}
 
+    .mail{display:flex;align-items:center;justify-content:center;gap:9px;min-height:52px;padding:0 20px;border-radius:999px;background:var(--orange);color:#fff;font-weight:700;font-size:17px;transition:transform .12s}
+    .mail:hover{color:#fff;transform:translateY(-2px)}
     h2{margin:10px 0 0;font-size:18px;font-weight:700;display:flex;align-items:center;justify-content:space-between}
     h2 small{font-size:13px;font-weight:600;color:var(--gris)}
     .roster{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
@@ -64,11 +62,6 @@
     .pied a{text-decoration:underline;color:var(--noir)}
 
     .vp-coin{position:absolute;top:0;right:0;font-size:9.5px;font-weight:700;letter-spacing:.3px;text-transform:uppercase;padding:5px 9px;background:#FF4655;color:#fff;border-bottom-left-radius:12px}
-    dialog{border:0;border-radius:24px;padding:22px;text-align:center;max-width:320px}
-    dialog::backdrop{background:rgba(0,0,0,.55)}
-    dialog img{width:240px;height:240px;display:block;margin:0 auto}
-    dialog p{margin:10px 0 14px;font-weight:600}
-    dialog button{border:0;border-radius:999px;background:var(--noir);color:#fff;font:600 14px "Outfit",sans-serif;padding:10px 22px;cursor:pointer}
     @media (prefers-reduced-motion:reduce){.carte{transition:none}}
   </style>
 </head>
@@ -84,12 +77,10 @@
     <div class="chiffre"><strong>190+</strong><span data-fr="collabs en 2026" data-en="brand deals in 2026">collabs en 2026</span></div>
   </section>
 
-  <div class="contacts">
-    <a class="c-noir" href="mailto:vanille@bloomtalent.fr">
-      <svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="M3.5 6.5L12 13l8.5-6.5"/></svg><span data-fr="Me contacter" data-en="Contact me">Me contacter</span></a>
-    <a class="c-blanc" href="https://www.linkedin.com/in/vanille-pois/" target="_blank" rel="noopener">LinkedIn</a>
-    <button class="c-blanc" type="button" id="btn-qr" aria-haspopup="dialog">QR code</button>
-  </div>
+  <a class="mail" href="mailto:vanille@bloomtalent.fr">
+    <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="M3.5 6.5L12 13l8.5-6.5"/></svg>
+    vanille@bloomtalent.fr
+  </a>
 
   <h2><span data-fr="Le roster" data-en="The roster">Le roster</span> <small data-fr="Touchez un créateur" data-en="Tap a creator">Touchez un créateur</small></h2>
   <div class="roster" id="roster"></div>
@@ -97,11 +88,6 @@
   <p class="pied"><span data-fr="Plus de détails sur" data-en="More on">Plus de détails sur</span> <a href="/" id="lien-site">bloomtalent.fr</a></p>
 </main>
 
-<dialog id="qr" aria-labelledby="qr-titre">
-  <img src="qr.png" width="240" height="240" alt="QR code vers bloomtalent.fr/roster">
-  <p id="qr-titre" data-fr="Scannez pour garder le roster" data-en="Scan to keep the roster">Scannez pour garder le roster</p>
-  <button type="button" id="qr-fermer" data-fr="Fermer" data-en="Close">Fermer</button>
-</dialog>
 
 <script src="/js/data.js"></script>
 <script>
@@ -151,9 +137,6 @@
   rendre();
   document.querySelectorAll(".langue button").forEach(function (b) { b.addEventListener("click", function () { lang = b.getAttribute("data-l"); try { localStorage.setItem("bloom-lang", lang); } catch (e) {} rendre(); }); });
 
-  var d = document.getElementById("qr");
-  document.getElementById("btn-qr").addEventListener("click", function () { d.showModal(); });
-  document.getElementById("qr-fermer").addEventListener("click", function () { d.close(); });
 })();
 </script>
 </body>
